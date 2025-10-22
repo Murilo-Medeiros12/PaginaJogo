@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    overflow-x: hidden;
+}
+.nav-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #010101;
+    height: 12dvh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.nav-topo button {
+    padding: 12px;
+    width: 8dvw;
+    border-radius: 10px;
+}
+
+.nav-topo img {
+    height: auto;
+    width: 5dvw;
+}
+
+.nav-topo ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-topo a {
+    text-decoration: none;
+    color: white;
+}
+
+
+.video-gif {
+    padding-top: 80px;
+    max-width: fit-content;
+    height: auto;
+}
+
+.video-gif img {
+    background-color: black;
+    width: 100dvw;
+    height: 80dvh;
+}
+
+.about-text {
+    align-items: center;
+}
+.sobre{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.sobre h3{
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-bottom: 10px;
+    font-size:25px;
+}
+.sobre h1{
+    font-size: 40px;
+}

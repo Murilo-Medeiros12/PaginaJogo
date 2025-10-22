@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ background-color: rgb(0, 0, 0);
+}
+.top-buttons {
+  justify-content: space-between;
+  display: flex;
+  height: 80px;
+  align-items: center;
+  background-color: rgb(0, 0, 0);
+  position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.top-buttons button {
+  border-color: rgb(255, 255, 255);
+  padding: 10px;
+  margin: 20px;
+  height: 45px;
+  width: 100px;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: white;
+  color: black;
+  
+  
+}
+
+.top-buttons button a {
+    background-color: white;
+  color: rgb(0, 0, 0);
+}
+
+
+
+.top-buttons ul {
+  padding-right: 75px;
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  background-color: rgb(0, 0, 0);
+}
+
+
+.top-buttons li {
+  color: aliceblue;
+}
+
+.top-buttons a {
+  color: white;
+}
+.btn1 {
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+ background-color: rgb(0, 0, 0);
+    padding: 15px;
+    border-color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+.div1 {
+background-color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90dvh;
+    flex-direction: column;
+    gap: 4px;
+}
+.btn3 {
+    border-radius: 10px;
+    margin-top: 50px;
+    border: 1px rgb(128, 0, 0) solid;
+    color: rgb(255, 255, 255);
+background-color: rgb(42, 0, 0);
+    padding: 15px;
+background-color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+.video{
+    border-radius: 20px;
+    margin-top: 10%;
+}
+.div2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 50px;
+}
+.img{
+  width: 600px;
+  border-radius: 15px;
+}
+.info{
+    color: white;
+    max-width: 600px;
+    font-size: 25px;
+  text-align: justify;
+}
